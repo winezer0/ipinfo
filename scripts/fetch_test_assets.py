@@ -38,7 +38,10 @@ def fetch(entry, dest):
     for attempt in range(3):
         temp = None
         try:
-            request = urllib.request.Request(entry["url"], headers={"User-Agent": "ipinfo-integration-tests"})
+            headers = {"User-Agent": "ipinfo-integration-tests"}
+            if "/releases/assets/" in entry["url"]:
+                headers["Accept"] = "application/octet-stream"
+            request = urllib.request.Request(entry["url"], headers=headers)
             with urllib.request.urlopen(request, timeout=30) as response:
                 with tempfile.NamedTemporaryFile(dir=dest, prefix=name + ".", suffix=".part", delete=False) as output:
                     temp = Path(output.name)
