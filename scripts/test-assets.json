@@ -36,18 +36,18 @@
   },
   {
     "name": "dbip-asn-ipv4.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/696839911",
-    "sha256": "a8a046de54fecaf151c8a2a1a4d966987ffd99d87d174b2f70d11cf5d1f28ff9"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/dbip-asn-ipv4.mmdb",
+    "sha256": "6407d82e69c3a3bd1317e358c1d67fb06c38c9b09ca5f9e2b8f159e1e72b579e"
   },
   {
     "name": "dbip-asn-ipv6.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/696839904",
-    "sha256": "20d1a49d46ad120d0194926826be5fba5eb1a656be4394086e108bd726882767"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/dbip-asn-ipv6.mmdb",
+    "sha256": "8859a913373258df1af9b82d92654ee55e0493fe8bef397260e6c2362a1ada41"
   },
   {
     "name": "dbip-asn.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/696839915",
-    "sha256": "48b8cf9222a646ef22d65d26596deab9e7f78947acccd9efdefb5cd27d4d5069"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/dbip-asn.mmdb",
+    "sha256": "b227892e92441627e1437bb6221cd4b8fb1795e53b1c3396b6ef89f1deef3042"
   },
   {
     "name": "dbip-city-ipv4.mmdb",
@@ -61,23 +61,23 @@
   },
   {
     "name": "geolite2-asn-ipv4.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/700009174",
-    "sha256": "4b5f96ef8f3b6964df344d0c5b3063a232d34e346aeb7f8279d10de8a3cc6253"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/geolite2-asn-ipv4.mmdb",
+    "sha256": "52afeeecabb18a0d23e2c130ed40d4fd37b984781a09823d4dac86e5cf05f022"
   },
   {
     "name": "geolite2-asn-ipv6.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/696839923",
-    "sha256": "cec83c34b4a236793b44a70ba04070a3e56ca77ba5a4dbb164bf9c53d683d927"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/geolite2-asn-ipv6.mmdb",
+    "sha256": "edef61f12ebc943f266f45e6512b87afaa0c2a923de0e2ef96f9792cd0985f0c"
   },
   {
     "name": "geolite2-city-ipv4.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/696839905",
-    "sha256": "5dd171d8437b51db35b8e4aeecec90e1cbe13be294537ffc0de6c5ae9e09dc76"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/geolite2-city-ipv4.mmdb",
+    "sha256": "683b72ff99149c22ee7219dafa80fa8adf6acefbb40f02c13141a63f57b71af4"
   },
   {
     "name": "geolite2-city-ipv6.mmdb",
-    "url": "https://api.github.com/repos/sapics/ip-location-db/releases/assets/696839836",
-    "sha256": "0b8c15bf024b1af77504103f2b34bc55cb2b89337b867d2d0ca94f54e6cd3913"
+    "url": "https://github.com/sapics/ip-location-db/releases/download/latest/geolite2-city-ipv6.mmdb",
+    "sha256": "bc2e65a9a4ada1938cb7b34b22c8eaeb71e3e89062ea2b09a4f1fdc570e78a51"
   },
   {
     "name": "qqwry.ipdb",
